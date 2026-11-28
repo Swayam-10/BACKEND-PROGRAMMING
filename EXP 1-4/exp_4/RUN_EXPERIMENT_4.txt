@@ -1,0 +1,13 @@
+EXPERIMENT 4 - RUN INSTRUCTIONS
+
+1. Open this exp_4 folder in VS Code.
+2. Open Terminal in this folder.
+3. Run: npm install
+4. Run: npm start
+5. Open: http://localhost:3000
+
+Keep the original exp_2 folder at the same relative location as in the supplied project,
+because Experiment 4 synchronizes its main data.json with ../exp_2/exp_2_testing/data.json.
+
+React and ReactDOM are loaded from the unpkg CDN, so an internet connection is required
+when opening the page for the ReactJS update counter.

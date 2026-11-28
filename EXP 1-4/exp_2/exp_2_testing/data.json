@@ -1,0 +1,36 @@
+[
+  {
+    "customerId": "CUS002",
+    "customerName": "Swayam",
+    "usn": "24btrct0321",
+    "branch": "CSE",
+    "previousArrangement": null,
+    "currentArrangement": {
+      "cupboardLength": 5,
+      "noOfCupboards": 1,
+      "noOfRacks": 3,
+      "noOfShelvesPerRack": 2,
+      "doorType": "lift",
+      "width": 100,
+      "height": 200,
+      "depth": 40
+    }
+  },
+  {
+    "customerId": "CUS003",
+    "customerName": "sayan",
+    "usn": "24btrctr123",
+    "branch": "iot",
+    "previousArrangement": null,
+    "currentArrangement": {
+      "cupboardLength": 5,
+      "noOfCupboards": 1,
+      "noOfRacks": 3,
+      "noOfShelvesPerRack": 2,
+      "doorType": "sliding",
+      "width": 100,
+      "height": 200,
+      "depth": 40
+    }
+  }
+]

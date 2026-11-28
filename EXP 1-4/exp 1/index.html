@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Rack Configurator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Library Rack Configurator</h1>
+        <p>Configure → Preview → Approve</p>
+    </header>
+
+    <!-- Hidden CSS Controls -->
+    <input type="radio" name="rack" id="r1" checked>
+    <input type="radio" name="rack" id="r2">
+    <input type="radio" name="rack" id="r3">
+
+    <input type="radio" name="shelf" id="s2" checked>
+    <input type="radio" name="shelf" id="s3">
+    <input type="radio" name="shelf" id="s4">
+
+    <input type="radio" name="door" id="slide" checked>
+    <input type="radio" name="door" id="lift">
+    <input type="radio" name="door" id="open">
+    <input type="radio" name="door" id="close">
+
+    <input type="radio" name="approval" id="yes">
+    <input type="radio" name="approval" id="no" checked>
+
+    <main>
+
+        <!-- CONFIGURATION -->
+        <section class="configuration">
+            <h2>1. Configure Rack</h2>
+
+            <b>Number of Racks</b>
+            <div class="options">
+                <label for="r1">1 Rack</label>
+                <label for="r2">2 Racks</label>
+                <label for="r3">3 Racks</label>
+            </div>
+
+            <b>Shelves per Rack</b>
+            <div class="options">
+                <label for="s2">2 Shelves</label>
+                <label for="s3">3 Shelves</label>
+                <label for="s4">4 Shelves</label>
+            </div>
+
+            <b>Door Type</b>
+            <div class="options">
+                <label for="slide">Sliding Door</label>
+                <label for="lift">Lift-up Door</label>
+                <label for="open">Open Rack</label>
+                <label for="close">Closed Door</label>
+            </div>
+
+            <b>Rack Dimensions</b>
+            <p>Width: 100 cm | Height: 200 cm | Depth: 40 cm</p>
+        </section>
+
+
+        <!-- PREVIEW -->
+        <section class="preview">
+            <h2>2. Rack Preview</h2>
+
+            <div class="rack-area">
+
+                <div class="rack">
+                    <div class="rack-top"></div>
+
+                    <div class="shelves">
+                        <div class="shelf"></div>
+                        <div class="shelf"></div>
+                        <div class="shelf"></div>
+                        <div class="shelf"></div>
+                    </div>
+
+                    <div class="door sliding">SLIDING</div>
+                    <div class="door lift">LIFT-UP</div>
+                    <div class="door closed">CLOSED</div>
+                </div>
+
+                <div class="rack">
+                    <div class="rack-top"></div>
+
+                    <div class="shelves">
+                        <div class="shelf"></div>
+                        <div class="shelf"></div>
+                        <div class="shelf"></div>
+                        <div class="shelf"></div>
+                    </div>
+
+                    <div class="door sliding">SLIDING</div>
+                    <div class="door lift">LIFT-UP</div>
+                    <div class="door closed">CLOSED</div>
+                </div>
+
+                <div class="rack">
+                    <div class="rack-top"></div>
+
+                    <div class="shelves">
+                        <div class="shelf"></div>
+                        <div class="shelf"></div>
+                        <div class="shelf"></div>
+                        <div class="shelf"></div>
+                    </div>
+
+                    <div class="door sliding">SLIDING</div>
+                    <div class="door lift">LIFT-UP</div>
+                    <div class="door closed">CLOSED</div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- APPROVAL -->
+        <section class="approval">
+            <h2>3. Approve Design</h2>
+
+            <p><strong>Are you satisfied with this rack design?</strong></p>
+
+            <div class="buttons">
+                <label for="yes" class="yes">Yes</label>
+                <label for="no" class="no">No</label>
+            </div>
+
+            <div class="message">
+                <strong>✓ Design Approved</strong>
+                <p>Rack is ready to be added to the library system.</p>
+            </div>
+
+            <div class="modify">
+                <strong>Modify Rack Design</strong>
+                <p>
+                    Select the required changes above and review
+                    the updated rack preview.
+                </p>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>

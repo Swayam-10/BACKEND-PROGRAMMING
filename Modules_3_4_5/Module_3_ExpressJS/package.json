@@ -1,0 +1,16 @@
+{
+  "name": "module_3_expressjs",
+  "version": "1.0.0",
+  "description": "Open this folder in VS Code. In the VS Code terminal run:",
+  "main": "Q10_Query_string_and_route_parameter_examples.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

@@ -1,0 +1,268 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: #333;
+}
+
+.container {
+    width: 1000px;
+    margin: 30px auto;
+}
+
+header {
+    background: #5b3a29;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+h2 {
+    color: #5b3a29;
+}
+
+input {
+    display: none;
+}
+
+/* OPTIONS */
+
+.options {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 10px 0 20px;
+}
+
+.options label {
+    padding: 10px 15px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.options label:hover {
+    background: #eee;
+}
+
+/* SELECTED OPTION */
+
+#r1:checked ~ main label[for="r1"],
+#r2:checked ~ main label[for="r2"],
+#r3:checked ~ main label[for="r3"],
+#s2:checked ~ main label[for="s2"],
+#s3:checked ~ main label[for="s3"],
+#s4:checked ~ main label[for="s4"],
+#slide:checked ~ main label[for="slide"],
+#lift:checked ~ main label[for="lift"],
+#open:checked ~ main label[for="open"],
+#close:checked ~ main label[for="close"] {
+    background: #5b3a29;
+    color: white;
+    border-color: #5b3a29;
+}
+
+/* RACK AREA */
+
+.rack-area {
+    height: 400px;
+    background: #eadbc8;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+/* RACK */
+
+.rack {
+    width: 220px;
+    height: 300px;
+    background: #8b5a35;
+    border: 8px solid #513321;
+    position: relative;
+    box-shadow: 8px 8px 0 #3d271b;
+}
+
+.rack-top {
+    position: absolute;
+    top: -18px;
+    left: -8px;
+    width: 220px;
+    height: 15px;
+    background: #6b4328;
+}
+
+/* SHELVES */
+
+.shelves {
+    position: absolute;
+    left: 15px;
+    right: 15px;
+    top: 15px;
+    bottom: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.shelf {
+    flex: 1;
+    border-bottom: 6px solid #513321;
+    position: relative;
+}
+
+.shelf::after {
+    content: "BOOKS";
+    position: absolute;
+    bottom: 8px;
+    left: 20px;
+    background: #65442d;
+    color: white;
+    padding: 3px;
+    font-size: 10px;
+}
+
+/* SHELF COUNT */
+
+#s2:checked ~ main .shelf:nth-child(n+3),
+#s3:checked ~ main .shelf:nth-child(n+4),
+#s4:checked ~ main .shelf:nth-child(n+5) {
+    display: none;
+}
+
+/* RACK COUNT */
+
+#r1:checked ~ main .rack:nth-child(n+2),
+#r2:checked ~ main .rack:nth-child(3) {
+    display: none;
+}
+
+/* DOORS */
+
+.door {
+    position: absolute;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* SLIDING */
+
+.sliding {
+    right: 8px;
+    top: 8px;
+    width: 105px;
+    height: 270px;
+    background: #b9d0daaa;
+    border: 4px solid #555;
+}
+
+/* LIFT-UP */
+
+.lift {
+    left: 8px;
+    top: -25px;
+    width: 190px;
+    height: 80px;
+    background: #b9d0daaa;
+    border: 4px solid #555;
+    transform: rotateX(55deg);
+    transform-origin: bottom;
+}
+
+/* CLOSED */
+
+.closed {
+    left: 8px;
+    top: 8px;
+    width: 190px;
+    height: 270px;
+    background: #79502f;
+    border: 5px solid #4b3022;
+}
+
+/* SHOW DOOR */
+
+#slide:checked ~ main .sliding {
+    display: flex;
+}
+
+#lift:checked ~ main .lift {
+    display: flex;
+}
+
+#close:checked ~ main .closed {
+    display: flex;
+}
+
+/* APPROVAL */
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.buttons label {
+    padding: 12px 30px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.yes {
+    background: #29803b;
+}
+
+.no {
+    background: #b13b32;
+}
+
+/* MESSAGES */
+
+.message,
+.modify {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.message {
+    background: #e5f6e8;
+    border: 1px solid #70b77a;
+}
+
+.modify {
+    display: block;
+    background: #fff3df;
+    border: 1px solid #d8ad6c;
+}
+
+#yes:checked ~ main .message {
+    display: block;
+}
+
+#yes:checked ~ main .modify {
+    display: none;
+}

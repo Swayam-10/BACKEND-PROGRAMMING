@@ -1,0 +1,6 @@
+mkdir express-module3
+cd express-module3
+code .
+npm init -y
+npm install express
+node app.js

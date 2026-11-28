@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Rack Configurator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Library Rack Configurator</h1>
+        <p>Configure → Preview → Approve</p>
+    </header>
+
+
+    <div class="layout">
+
+        <!-- CONFIGURATION -->
+
+        <section class="configuration">
+
+            <h2>Customer Details</h2>
+
+            <label>Customer ID</label>
+            <input
+                type="text"
+                id="customerId"
+                value=""
+                placeholder="Automatically generated on submit"
+                readonly
+            >
+
+            <label>Customer Name</label>
+            <input type="text" id="customerName" value="Swayam">
+
+            <label>USN</label>
+            <input type="text" id="usn" value="" placeholder="Enter USN">
+
+            <label>Branch</label>
+            <input type="text" id="branch" value="" placeholder="Enter Branch">
+
+
+            <h2>Rack Configuration</h2>
+
+            <label>Cupboard Length (ft)</label>
+            <input type="text" id="cupboardLength" value="6">
+
+            <label>Number of Racks</label>
+            <input type="text" id="racks" value="2">
+
+            <label>Shelves per Rack</label>
+            <input type="text" id="shelves" value="5">
+
+            <label>Width (cm)</label>
+            <input type="text" id="width" value="100">
+
+            <label>Height (cm)</label>
+            <input type="text" id="height" value="200">
+
+            <label>Depth (cm)</label>
+            <input type="text" id="depth" value="40">
+
+
+            <label>Door Type</label>
+
+            <select id="door">
+
+                <option value="sliding">
+                    Sliding Door
+                </option>
+
+                <option value="lift">
+                    Lift-up Door
+                </option>
+
+                <option value="open">
+                    Open Rack
+                </option>
+
+                <option value="closed">
+                    Closed Door
+                </option>
+
+            </select>
+
+
+            <div class="buttons">
+
+                <button id="redesign">
+                    Redesign
+                </button>
+
+                <button id="submit">
+                    Submit
+                </button>
+
+            </div>
+
+
+            <p id="error"></p>
+
+            <div id="notification"></div>
+
+        </section>
+
+
+        <!-- PREVIEW -->
+
+        <section class="preview">
+
+            <h2>Rack Preview</h2>
+
+            <p id="dimensions"></p>
+
+            <div id="preview"></div>
+
+        </section>
+
+    </div>
+
+
+    <!-- APPROVAL -->
+
+    <section class="approval">
+
+        <h2>Approve Design</h2>
+
+        <h3>Are you satisfied with this rack design?</h3>
+
+        <button id="yes">
+            Yes
+        </button>
+
+        <button id="no">
+            No
+        </button>
+
+        <p id="result"></p>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

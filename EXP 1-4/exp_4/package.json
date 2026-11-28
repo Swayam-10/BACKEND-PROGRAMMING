@@ -1,0 +1,12 @@
+{
+  "name": "experiment-3-express-rack-configurator",
+  "version": "1.0.0",
+  "description": "Experiment 3 - Express.js CRUD API using Experiment 2 JSON data",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
